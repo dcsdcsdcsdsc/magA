@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oliy Majlis - O'zbekiston Parlament</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* CSS Kod */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+        }
+        header {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        nav {
+            background: #333;
+            padding: 10px;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            text-align: center;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #ffd700;
+        }
+        .hero {
+            background: url('https://via.placeholder.com/1920x600?text=Oliy+Majlis+Binosi') no-repeat center/cover;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .hero h1 {
+            font-size: 3em;
+        }
+        section {
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .about, .history, .structure {
+            background: white;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .gallery img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2em; }
+            nav ul li { display: block; margin: 10px 0; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Oliy Majlis</h1>
+        <p>O'zbekiston Respublikasining Parlament</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#about">Haqida</a></li>
+            <li><a href="#history">Tarix</a></li>
+            <li><a href="#structure">Tuzilish</a></li>
+            <li><a href="#gallery">Galereya</a></li>
+            <li><a href="#contact">Aloqa</a></li>
+        </ul>
+    </nav>
+    <div class="hero">
+        <h1>Oliy Majlisga Xush Kelibsiz!</h1>
+    </div>
+    <section id="about" class="about">
+        <h2>Haqida</h2>
+        <p>Oliy Majlis O'zbekiston Respublikasining eng yuqori qonun chiqaruvchi organi hisoblanadi. U deputatlar palatasi va Senatdan iborat. Parlament qonunlar qabul qiladi, hukumatni nazorat qiladi va mamlakatning rivojlanish strategiyasini belgilaydi.</p>
+    </section>
+    <section id="history" class="history">
+        <h2>Tarix</h2>
+        <p>Oliy Majlis 1994 yilda tashkil etilgan. U O'zbekiston mustaqilligini e'lon qilgandan keyin qonun chiqaruvchi hokimiyatni mustahkamlash uchun yaratildi. Parlamentning birinchi sessiyasi 1995 yilda bo'lib o'tgan.</p>
+    </section>
+    <section id="structure" class="structure">
+        <h2>Tuzilish</h2>
+        <p>Oliy Majlis ikki palatadan iborat: Qonunchilik palatasi (150 deputat) va Senat (100 senator). Ular qonunlarni muhokama qiladi va qabul qiladi.</p>
+    </section>
+    <section id="gallery">
+        <h2>Galereya (30 ta rasm)</h2>
+        <div class="gallery">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+1+Oliy+Majlis+Binosi" alt="Oliy Majlis Binosi">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+2+Deputatlar+Yig'ilishi" alt="Deputatlar Yig'ilishi">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+3+Senat+Sessiyasi" alt="Senat Sessiyasi">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+4+Qonun+Muqokamasi" alt="Qonun Muqokamasi">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+5+Parlament+Zali" alt="Parlament Zali">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+6+Deputat+Nutqi" alt="Deputat Nutqi">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+7+Oliy+Majlis+Logotipi" alt="Oliy Majlis Logotipi">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+8+Tarixiy+Sessiya" alt="Tarixiy Sessiya">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+9+Deputatlar+Guruhi" alt="Deputatlar Guruhi">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+10+Qonun+Kitobi" alt="Qonun Kitobi">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+11+Parlament+Binosi+Ichki" alt="Parlament Binosi Ichki">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+12+Senat+A'zolari" alt="Senat A'zolari">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+13+Qonun+Chiqarish+Jarayoni" alt="Qonun Chiqarish Jarayoni">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+14+Oliy+Majlis+Bayrogi" alt="Oliy Majlis Bayrogi">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+15+Deputat+Intervyu" alt="Deputat Intervyu">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+16+Parlament+Kutubxonasi" alt="Parlament Kutubxonasi">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+17+Qonun+Muqokamasi+2" alt="Qonun Muqokamasi 2">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+18+Oliy+Majlis+Tashqi+Koridori" alt="Oliy Majlis Tashqi Koridori">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+19+Senat+Yig'ilishi" alt="Senat Yig'ilishi">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+20+Deputatlar+Fotosi" alt="Deputatlar Fotosi">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+21+Qonun+Imzolanishi" alt="Qonun Imzolanishi">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+22+Parlament+Arxivi" alt="Parlament Arxivi">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+23+Oliy+Majlis+Simvolikasi" alt="Oliy Majlis Simvolikasi">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+24+Deputat+Nutqi+2" alt="Deputat Nutqi 2">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+25+Qonun+Chiqarish+Komissiyasi" alt="Qonun Chiqarish Komissiyasi">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+26+Parlament+Binosi+Tungi" alt="Parlament Binosi Tungisi">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+27+Senat+A'zolari+2" alt="Senat A'zolari 2">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+28+Qonun+Muqokamasi+3" alt="Qonun Muqokamasi 3">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+29+Oliy+Majlis+Bayrami" alt="Oliy Majlis Bayrami">
+            <img src="https://via.placeholder.com/300x200?text=Rasm+30+Deputatlar+Yig'ilishi+2" alt="Deputatlar Yig'ilishi 2">
+        </div>
+    </section>
+    <section id="contact">
+        <h2>Aloqa</h2>
+        <p>Email: info@oliymajlis.uz | Telefon: +998 71 123-45-67</p>
+    </section>
+    <footer>
+        <p>&copy; 2023 Oliy Majlis. Barcha huquqlar himoyalangan.</p>
+    </footer>
+    <script>
+        // JavaScript Kod (oddiy animatsiya)
+        document.addEventListener('DOMContentLoaded', function() {
+            const images = document.querySelectorAll('.gallery img');
+            images.forEach(img => {
+                img.addEventListener('click', () => {
+                    alert('Bu rasmni kattalashtirish uchun modal qo'shishingiz mumkin!');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
